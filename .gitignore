@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/README.md
+!/ranking.py
+!/test_ranking.py
+!/docs/
+!/docs/evaluation.md
+!/materials/
+!/materials/presentation-1.pdf
+!/materials/presentation-2.pdf
+!/materials/demo.mp4
+!/figures/
+!/figures/*.jpg
