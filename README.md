@@ -53,7 +53,7 @@ flowchart TD
 
 데이터 분석 담당으로서 증상 검색 후 병원 탐색을 미루는 상황을 구체화하고, 병원 후보를 비교할 때 필요한 정보와 추천 기준을 제안했다. 기획·개발 팀원들과 검색 결과에서 병원 목록으로 이어지는 과정을 정리하고 최종 시연 흐름을 구성했다.
 
-**[52초 서비스 시연 보기](https://youngmin-data-portfolio.dataenginerring22.chatgpt.site/projects/medilux-hackathon/demo.mp4)** · [영상 파일](materials/demo.mp4)
+[52초 시연 영상 보기](materials/demo.mp4)
 
 ## 5. 병원 탐색이 실제 방문으로 이어졌을까?
 
@@ -74,6 +74,5 @@ python ranking.py
 python -m unittest -v
 ```
 
-- [서비스 화면과 시연 영상](https://youngmin-data-portfolio.dataenginerring22.chatgpt.site/projects/medilux-hackathon)
 - [직장인의 병원 방문이 늦어지는 이유와 사용자 시나리오](materials/presentation-1.pdf)
 - [병원 추천 기준과 재방문 기능 설계](materials/presentation-2.pdf)
